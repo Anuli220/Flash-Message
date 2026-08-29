@@ -1,0 +1,14 @@
+.congratulations p{
+  padding: 10px;
+  margin-left: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.congratulations h1{
+  justify-self: center;
+}
+
+button{
+  margin-left: 50px;
+} 
